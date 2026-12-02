@@ -1,0 +1,32 @@
+id,title,category,priority,hours,status
+1,C Programming Loops Practice,Study,High,2.0,Completed
+2,Discrete Mathematics Assignment 1,College,High,3.0,Completed
+3,Morning Jog and Stretching,Personal,Low,1.0,Completed
+4,Python Lists and Dictionaries Notes,Study,High,2.5,Completed
+5,Computer Fundamentals Lab File,College,Medium,2.0,Completed
+6,Clean Study Desk and Room,Personal,Low,1.0,Completed
+7,HTML and CSS Portfolio Page,Study,Medium,3.5,Pending
+8,Digital Electronics Truth Tables,Study,High,2.0,Completed
+9,Submit Library Book Renewal,College,Medium,0.5,Completed
+10,Buy Semester Textbooks,Personal,Medium,1.5,Completed
+11,Python File Handling Revision,Study,High,2.0,Completed
+12,Prepare Presentation on Operating Systems,College,High,4.0,Pending
+13,Call Parents and Catch Up,Personal,Medium,0.5,Completed
+14,Solve Previous Year C Exam Paper,Study,High,3.0,Pending
+15,Attend Tech Club Orientation,College,Low,1.5,Completed
+16,Pandas DataFrame Basics Tutorial,Study,Medium,2.0,Completed
+17,Grocery Shopping for Hostel,Personal,Medium,1.5,Pending
+18,English Communication Essay Draft,College,Medium,1.5,Completed
+19,Install Matplotlib and Test Charts,Study,Low,1.0,Completed
+20,Update LinkedIn Profile,Personal,Low,1.0,Pending
+21,Matrix Multiplication Practice Problems,Study,High,2.5,Completed
+22,Get Lab Record Signed by Professor,College,High,0.5,Completed
+23,Evening Badminton Match,Personal,Low,1.5,Completed
+24,Debug Python Capstone Menu Loop,Study,High,2.0,Completed
+25,Fill Semester Exam Form Online,College,High,0.5,Completed
+26,Organize Google Drive Study Folders,Personal,Low,1.0,Pending
+27,Boolean Algebra Simplification Exercises,Study,Medium,2.0,Pending
+28,Group Study Session for Midterms,College,High,3.0,Completed
+29,Laundry and Ironing Clothes,Personal,Medium,1.5,Completed
+30,Write Capstone Project Final Report,College,High,3.5,Pending
+31,Python Viva Prep,Study,High,2.0,Pending
