@@ -1,23 +1,129 @@
-📌 Project OverviewThe Student Productivity & Task Management System is a unified, command-line Python application designed to help college students organize daily academic tasks, track study and project hours, and gain visual insights into their productivity habits.Built as a BCA Semester 1 Python Capstone Project, the system combines persistent CSV file handling, strict input validation, Pandas statistical summaries, and Matplotlib data visualizations into one seamless terminal workflow.✨ Key FeaturesModule / PhaseFeatureDescriptionPhase 1: DesignStructured SchemaOrganizes tasks with auto-incremented IDs, categories (Study, College, Personal), priority levels (High, Medium, Low), estimated hours, and status.Phase 2: StorageFull CRUD OperationsAdd new tasks, view all records, search by title/category keyword, mark tasks as Completed, and delete entries directly in tasks.csv.Phase 3: AnalyticsPandas SummaryAutomatically computes total tasks, completed vs. pending counts, overall completion percentage, and total logged hours.Phase 3: VisualsAutomated ChartsExports high-resolution PNG charts (category_chart.png and status_chart.png) comparing hours across categories and completion ratios.Phase 4: SafetyException HandlingProtects against empty titles, invalid categories/priorities, non-numeric or out-of-range hours (0.5–24), and file permission errors without crashing.📂 Repository Structurestudent-productivity-manager/
-├── project.py           # Main unified application (Phases 1–4: CLI Menu, CRUD, Analytics & Validation)
-├── tasks.csv            # Persistent CSV database pre-loaded with 30+ realistic student tasks
-├── category_chart.png   # Generated bar chart of total study & work hours by category
-├── status_chart.png     # Generated pie chart of task completion breakdown
-├── Project_Report.pdf   # Complete capstone project report with screenshots and test results
-└── README.md            # Project documentation and setup instructions
-🗄️ Data Schema (tasks.csv)Every record in tasks.csv follows a clean 6-column structure:ColumnData TypeValidation / Allowed ValuesExampleidIntegerAuto-generated sequential ID (1, 2, 3...)1titleStringNon-empty task description (no commas)C Programming Loops PracticecategoryStringStudy, College, PersonalStudypriorityStringHigh, Medium, LowHighhoursFloatValid number between 0.5 and 24.02.0statusStringPending or CompletedCompleted🚀 Installation & How to Run1. PrerequisitesEnsure you have Python 3.8 or higher installed on your system.2. Clone the Repositorygit clone https://github.com/Kanak0091/student-productivity-manager.git
-cd student-productivity-manager
-3. Install Required Librariespip install pandas matplotlib
-4. Run the Applicationpython project.py
-🖥️ Interactive Menu GuideOnce launched, choose an option from 1 to 7:====================================
-  STUDENT PRODUCTIVITY MANAGER      
-====================================
-1. Add New Task
-2. View All Tasks
-3. Search Task
-4. Mark Task as Completed
-5. Delete Task
-6. View Analytics & Generate Charts
-7. Exit
-Enter your choice (1-7):
-📊 Sample Analytics & Visual OutputsSelecting Option 6 analyzes tasks.csv using Pandas and generates two visual charts inside the project directory:Total Tasks Analyzed: 31 (22 Completed, 9 Pending)Overall Completion Rate: 71.0%Total Hours Logged: 57.0 hrs🧪 Testing & Exception HandlingThe application has been tested against valid, invalid, and boundary test cases:Empty Inputs: Rejects blank task titles or search keywords gracefully.Type Validation: Catches non-numeric hour entries (e.g., "abc") via try-except ValueError.Boundary Limits: Enforces estimated hours strictly within 0.5 to 24 hours.ID Verification: Prevents crashes when non-existent or non-numeric Task IDs are entered during updates or deletions.👨‍💻 AuthorKanak Sachin ChaudharyBCA – Semester 1 | Python Programming Capstone Project🔗 GitHub: @Kanak0091
+<div align="center">
+  <img src="header_banner.png" width="100%" alt="Student Productivity Manager Header"/>
+</div>
+
+<br/>
+
+<div align="center">
+
+[![Python](https://img.shields.io/badge/Python-3.8%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=for-the-badge&logo=pandas&logoColor=white)](https://pandas.pydata.org/)
+[![Matplotlib](https://img.shields.io/badge/Matplotlib-Visualizations-11557c?style=for-the-badge&logo=plotly&logoColor=white)](https://matplotlib.org/)
+[![Storage](https://img.shields.io/badge/Storage-CSV%20Database-2ea44f?style=for-the-badge&logo=files&logoColor=white)](#)
+[![Course](https://img.shields.io/badge/BCA-Semester%201%20Capstone-ff6b6b?style=for-the-badge)](#)
+
+</div>
+
+---
+
+## 📌 Project Overview
+
+**Student Productivity & Task Management System** is a unified, command-line Python application built to help students organize daily academic assignments, lab work, exam preparation, and personal routines in one place.
+
+Designed as a single integrated application (`project.py`), it combines persistent CSV file storage with **Pandas** data analytics and **Matplotlib** chart generation to turn everyday task logs into clear productivity insights.
+
+---
+
+## ✨ Key Features
+
+- **Complete Task Management (CRUD):** Add new tasks with auto-incremented IDs, view all saved tasks, search by title or category keyword, mark tasks as `Completed`, and delete outdated tasks.
+- **Persistent CSV Storage:** Automatically initializes and updates `tasks.csv` so all task records stay saved across sessions.
+- **Automated Productivity Analytics:** Uses **Pandas** to calculate total tasks, completed vs. pending counts, overall completion rate (`%`), and total logged hours.
+- **Visual Data Insights:** Uses **Matplotlib** to generate and export a bar chart (`category_chart.png`) comparing hours spent across categories and a pie chart (`status_chart.png`) displaying task completion ratios.
+- **Input Validation & Exception Handling:** Validates empty titles, allowed categories/priorities, numeric hour ranges (`0.5` to `24.0`), missing task IDs, and file errors so the program runs without crashing.
+
+---
+
+## 📂 Repository Structure
+
+- **`project.py`** — Unified CLI application (Phases 1–4: Design, CRUD, Analytics & Error Handling)
+- **`tasks.csv`** — CSV database pre-populated with 31 sample student task records
+- **`category_chart.png`** — Generated bar chart of total study & work hours by category
+- **`status_chart.png`** — Generated pie chart of completed vs. pending tasks
+- **`header_banner.png` & `footer_banner.png`** — Custom repository banners
+- **`README.md`** — Project documentation and execution steps
+
+---
+
+## 🗄️ Data Schema (`tasks.csv`)
+
+Each row in `tasks.csv` stores 6 structured fields:
+
+| Field | Data Type | Allowed Values / Validation Rules | Example |
+| :--- | :--- | :--- | :--- |
+| **`id`** | Integer | Auto-generated sequential ID (`1, 2, 3...`) | `1` |
+| **`title`** | String | Non-empty task description (no commas) | `Python Viva Prep` |
+| **`category`** | String | `Study`, `College`, or `Personal` | `Study` |
+| **`priority`** | String | `High`, `Medium`, or `Low` | `High` |
+| **`hours`** | Float | Estimated duration between `0.5` and `24.0` hrs | `2.0` |
+| **`status`** | String | `Pending` (default) or `Completed` | `Completed` |
+
+---
+
+## 🚀 Installation & How to Run
+
+1. **Clone the repository:** `git clone [https://github.com/Kanak0091/student-productivity-manager.git](https://github.com/Kanak0091/student-productivity-manager.git)`
+2. **Open the project folder:** `cd student-productivity-manager`
+3. **Install required libraries:** `pip install pandas matplotlib`
+4. **Run the application:** `python project.py`
+
+---
+
+## 🖥️ Application Menu Options
+
+When you run `python project.py`, select from the interactive menu (`1` to `7`):
+
+| Option | Action | Description |
+| :---: | :--- | :--- |
+| **`1`** | **Add New Task** | Prompts for title, category, priority, and hours; saves to `tasks.csv`. |
+| **`2`** | **View All Tasks** | Displays every saved task with its ID, category, priority, hours, and status. |
+| **`3`** | **Search Task** | Filters tasks matching a keyword in the task title or category. |
+| **`4`** | **Mark Task as Completed** | Updates the selected task's status from `Pending` to `Completed`. |
+| **`5`** | **Delete Task** | Removes a task permanently from `tasks.csv` by its Task ID. |
+| **`6`** | **View Analytics & Charts** | Prints Pandas summary metrics and saves `category_chart.png` & `status_chart.png`. |
+| **`7`** | **Exit** | Safely closes the application. |
+
+---
+
+## 📊 Sample Analytics & Visual Outputs
+
+Running **Option 6** on the included 31-task dataset (`57.0` total logged hours, `71.0%` completion rate) generates the following charts directly in the project folder:
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center"><b>Hours Spent by Category</b></td>
+      <td align="center"><b>Task Completion Breakdown</b></td>
+    </tr>
+    <tr>
+      <td><img src="category_chart.png" width="400" alt="Category Bar Chart"/></td>
+      <td><img src="status_chart.png" width="400" alt="Status Pie Chart"/></td>
+    </tr>
+  </table>
+</div>
+
+---
+
+## 🧪 Testing & Exception Handling Summary
+
+| Test ID | Test Case | Input Given | Expected & Observed Outcome | Status |
+| :--- | :--- | :--- | :--- | :---: |
+| **TC-01** | Valid Task Entry | `"Python Viva Prep"`, `Study`, `High`, `2.0` | Saved to `tasks.csv` with auto-assigned ID | ✅ Pass |
+| **TC-02** | Invalid Hour Type | `"abc"` for estimated hours | Caught by `ValueError`; clean error printed | ✅ Pass |
+| **TC-03** | Boundary Check | `0` or `30` for estimated hours | Rejected; enforces `0.5` to `24` hours limit | ✅ Pass |
+| **TC-04** | Invalid Task ID | `"xyz"` or `999` in Complete/Delete | Handled gracefully without crashing | ✅ Pass |
+| **TC-05** | Invalid Menu Choice | `9` at main menu prompt | Prompts user to enter a number from `1` to `7` | ✅ Pass |
+
+---
+
+## 👨‍💻 Author
+
+**Kanak Sachin Chaudhary**  
+*BCA — Semester 1 | Python Programming Capstone Project*  
+🔗 GitHub: [@Kanak0091](https://github.com/Kanak0091)
+
+<br/>
+
+<div align="center">
+  <img src="footer_banner.png" width="100%" alt="Student Productivity Manager Footer"/>
+</div>
